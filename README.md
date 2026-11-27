@@ -1,3 +1,3 @@
 # UpcomingMovies API
 
-A basic API that lists upcoming movie releases.
+A REST API that shows movies releasing in theatres this month.
